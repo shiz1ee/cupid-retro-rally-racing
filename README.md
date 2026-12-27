@@ -9,3 +9,9 @@ Controls: W or Up to accelerate, S or Down to brake, A/D or Left/Right to steer,
 **[Play it on Cupid](https://cupid.hackclub.com/play/b5m9td34sn)**
 
 Made with [Cupid](https://cupid.hackclub.com), a Hack Club program, in [LÖVE](https://love2d.org). Cupid updates this repository each time a devlog is posted from the game’s editor, so changes made here on GitHub are replaced by the next one. To write your own README, add a README.md to the game in the editor.
+
+## credit
+
+the background mountain image and grass was from this : 
+[asset](https://free-game-assets.itch.io/nature-landscapes-free-pixel-art)
+
